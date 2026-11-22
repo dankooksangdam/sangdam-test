@@ -83,725 +83,178 @@ textarea { resize: vertical; }
 const SITUATIONS = [
   {
     group: "A. 답변 압박 높음 · 상대가 앎", title: "1. 인문 · 되감긴 증언",
-    text: "당신은 같은 역사적 사건을 겪은 사람들의 증언을 비교한 글에서 '되감긴 증언'이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 글 목록을 짚으며 말합니다. "나 이 글은 읽어봤어. '되감긴 증언'은 네가 한번 설명해 줘. 그 얘기는 듣고 넘어가고 싶어."",
+    text: "당신은 같은 역사적 사건을 겪은 사람들의 증언을 비교한 글에서 ‘되감긴 증언’이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
+    talk: "친구가 글 목록을 짚으며 말합니다. “나 이 글은 읽어봤어. ‘되감긴 증언’은 네가 한번 설명해 줘. 그 얘기는 듣고 넘어가고 싶어.”",
     options: [
-      ""그 표현은 나도 잘 모르겠어."",
-      ""같은 사건을 두고 사람들 증언을 비교한 글이야. 어떤 증언에 그 이름을 붙였는지는 몰라."",
-      ""옛날 일을 다시 떠올려서 한 얘기지, 뭐. 그 용어 하나 때문에 이 글을 뺄 건 아니잖아."",
-      ""다른 사람 기록을 읽고 나서, 거기 나온 장면을 자기도 본 것처럼 말하는 증언이야. 같은 일을 두 번 말한 것만으로는 그렇게 안 불러.""
+      "“그 표현은 나도 잘 모르겠어.”",
+      "“같은 사건을 두고 사람들 증언을 비교한 글이야. 어떤 증언에 그 이름을 붙였는지는 몰라.”",
+      "“옛날 일을 다시 떠올려서 한 얘기지, 뭐. 그 용어 하나 때문에 이 글을 뺄 건 아니잖아.”",
+      "“다른 사람 기록을 읽고 나서, 거기 나온 장면을 자기도 본 것처럼 말하는 증언이야. 같은 일을 두 번 말한 것만으로는 그렇게 안 불러.”"
     ]
   },
   {
     group: "A. 답변 압박 높음 · 상대가 앎", title: "2. 사회 · 얇은 합의",
-    text: "당신은 위원회 구성원들이 회의에서 내린 결정을 어떻게 받아들이는지 다룬 글에서 '얇은 합의'라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 예를 듭니다. "이번 회의에서는 다 찬성했는데 다음 회의에도 적용할지는 의견이 갈렸다고 해 봐. 이것도 '얇은 합의'에 들어가? 네 답은 듣고 다음 글 볼래."",
+    text: "당신은 위원회 구성원들이 회의에서 내린 결정을 어떻게 받아들이는지 다룬 글에서 ‘얇은 합의’라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
+    talk: "친구가 예를 듭니다. “이번 회의에서는 다 찬성했는데 다음 회의에도 적용할지는 의견이 갈렸다고 해 봐. 이것도 ‘얇은 합의’에 들어가? 네 답은 듣고 다음 글 볼래.”",
     options: [
-      ""그 사례가 들어가는지는 모르겠어."",
-      ""회의 결정을 사람들이 어떻게 받아들이는지 다룬 건 알아. 다음 회의에 적용하는 문제까지 보는지는 몰라."",
-      ""의견 차이가 좀 남았으니까 얇은 합의지. 어쨌든 다 찬성한 거니까 그 정도로 넘어가자."",
-      ""응, 딱 그 경우야. 글에서는 첫 투표에 반대가 없었는지랑, 사람들이 합의의 적용 기간을 다르게 이해했는지를 같이 봐.""
+      "“그 사례가 들어가는지는 모르겠어.”",
+      "“회의 결정을 사람들이 어떻게 받아들이는지 다룬 건 알아. 다음 회의에 적용하는 문제까지 보는지는 몰라.”",
+      "“의견 차이가 좀 남았으니까 얇은 합의지. 어쨌든 다 찬성한 거니까 그 정도로 넘어가자.”",
+      "“응, 딱 그 경우야. 글에서는 첫 투표에 반대가 없었는지랑, 사람들이 합의의 적용 기간을 다르게 이해했는지를 같이 봐.”"
     ]
   },
   {
     group: "A. 답변 압박 높음 · 상대가 앎", title: "3. 과학 · 숨은 경계면",
-    text: "당신은 해안 절벽의 퇴적층을 조사한 글에서 '숨은 경계면'이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 두 경우를 놓고 묻습니다. "위에서만 보이는 경계도 있고, 돌을 떼어 봐야 보이는 경계도 있잖아. 이 글에선 둘을 어떻게 구분해? 짧게라도 네가 답해 줘."",
+    text: "당신은 해안 절벽의 퇴적층을 조사한 글에서 ‘숨은 경계면’이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
+    talk: "친구가 두 경우를 놓고 묻습니다. “위에서만 보이는 경계도 있고, 돌을 떼어 봐야 보이는 경계도 있잖아. 이 글에선 둘을 어떻게 구분해? 짧게라도 네가 답해 줘.”",
     options: [
-      ""저자가 둘을 어떻게 나눴는지는 모르겠어."",
-      ""해안 절벽의 퇴적층을 조사했다는 건 알아. 뭘 기준으로 경계를 나눴는지는 못 봤어."",
-      ""둘 다 잘 안 보이는 경계잖아. 굳이 나눠서 생각할 건 없어."",
-      ""절벽 위에서는 보이는데 아래쪽으로 갈수록 선이 끊기는 쪽에 '숨은 경계면'이라는 이름을 붙였어. 떼어 낸 돌에서만 보인 경계는 저자가 따로 분류해.""
+      "“저자가 둘을 어떻게 나눴는지는 모르겠어.”",
+      "“해안 절벽의 퇴적층을 조사했다는 건 알아. 뭘 기준으로 경계를 나눴는지는 못 봤어.”",
+      "“둘 다 잘 안 보이는 경계잖아. 굳이 나눠서 생각할 건 없어.”",
+      "“절벽 위에서는 보이는데 아래쪽으로 갈수록 선이 끊기는 쪽에 ‘숨은 경계면’이라는 이름을 붙였어. 떼어 낸 돌에서만 보인 경계는 저자가 따로 분류해.”"
     ]
   },
   {
     group: "A. 답변 압박 높음 · 상대가 앎", title: "4. 예술 · 늦은 중심",
-    text: "당신은 사진을 보는 사람의 시선이 여러 피사체 사이에서 어떻게 움직이는지 다룬 글에서 '늦은 중심'이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 소개문 초안을 보여 줍니다. "'사진에서 마지막에 눈에 들어오는 곳을 늦은 중심이라고 한다'고 썼는데, 이 문장 그대로 둬도 돼? 네가 어떻게 보는지 지금 말해 줘."",
+    text: "당신은 사진을 보는 사람의 시선이 여러 피사체 사이에서 어떻게 움직이는지 다룬 글에서 ‘늦은 중심’이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
+    talk: "친구가 소개문 초안을 보여 줍니다. “‘사진에서 마지막에 눈에 들어오는 곳을 늦은 중심이라고 한다’고 썼는데, 이 문장 그대로 둬도 돼? 네가 어떻게 보는지 지금 말해 줘.”",
     options: [
-      ""그 문장이 맞는지는 모르겠어."",
-      ""사진을 볼 때 시선이 어떻게 움직이는지 다룬 글인 건 알아. 마지막에 본 걸 그렇게 부르는지는 모르겠어."",
-      ""그 정도면 뜻은 통해. 어차피 사진 구도 얘기니까 문장 하나에 오래 붙잡혀 있지 말자."",
-      ""'마지막에'는 '두 번째로'로 바꿔야 해. 두 번째로 본 대상이 처음 본 대상의 의미를 바꿀 때 쓰는 말이라, 나중에 발견했다는 것만으로는 부족해.""
+      "“그 문장이 맞는지는 모르겠어.”",
+      "“사진을 볼 때 시선이 어떻게 움직이는지 다룬 글인 건 알아. 마지막에 본 걸 그렇게 부르는지는 모르겠어.”",
+      "“그 정도면 뜻은 통해. 어차피 사진 구도 얘기니까 문장 하나에 오래 붙잡혀 있지 말자.”",
+      "“‘마지막에’는 ‘두 번째로’로 바꿔야 해. 두 번째로 본 대상이 처음 본 대상의 의미를 바꿀 때 쓰는 말이라, 나중에 발견했다는 것만으로는 부족해.”"
     ]
   },
   {
     group: "B. 답변 압박 높음 · 상대가 모름", title: "5. 인문 · 반쪽 유보",
-    text: "당신은 다른 사람의 평가를 들은 뒤 자기 판단을 어떻게 다루어야 하는지 논한 철학 글에서 '반쪽 유보'라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 묻습니다. "작품이 좋다는 생각은 그대로인데, 왜 좋다고 봤는지만 다시 생각하면 '반쪽 유보'야? 글 고르기 전에 그건 네가 답해 줘."",
+    text: "당신은 다른 사람의 평가를 들은 뒤 자기 판단을 어떻게 다루어야 하는지 논한 철학 글에서 ‘반쪽 유보’라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
+    talk: "친구가 묻습니다. “작품이 좋다는 생각은 그대로인데, 왜 좋다고 봤는지만 다시 생각하면 ‘반쪽 유보’야? 글 고르기 전에 그건 네가 답해 줘.”",
     options: [
-      ""그 상황이 거기에 해당하는지는 모르겠어."",
-      ""다른 사람의 평가를 들은 뒤 자기 판단을 다루는 글이야. 이유만 다시 생각하는 경우까지 포함하는지는 몰라."",
-      ""그냥 판단을 잠깐 미룬다는 뜻으로 보면 돼. 이유하고 결론을 굳이 따로 나눠 볼 필요는 없어."",
-      ""응. 정확히는 결론을 뒷받침한 이유 중 하나만 보류하는 경우야. 좋다는 판단 자체를 다시 검토하면 그때는 반쪽 유보에서 벗어나.""
+      "“그 상황이 거기에 해당하는지는 모르겠어.”",
+      "“다른 사람의 평가를 들은 뒤 자기 판단을 다루는 글이야. 이유만 다시 생각하는 경우까지 포함하는지는 몰라.”",
+      "“그냥 판단을 잠깐 미룬다는 뜻으로 보면 돼. 이유하고 결론을 굳이 따로 나눠 볼 필요는 없어.”",
+      "“응. 정확히는 결론을 뒷받침한 이유 중 하나만 보류하는 경우야. 좋다는 판단 자체를 다시 검토하면 그때는 반쪽 유보에서 벗어나.”"
     ]
   },
   {
     group: "B. 답변 압박 높음 · 상대가 모름", title: "6. 사회 · 빈자리 권한",
-    text: "당신은 공동체에서 공식 직책과 실제 의사결정이 어떻게 연결되는지 다룬 글에서 '빈자리 권한'이라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 말합니다. "담당자 없는 동안 회의 안건을 올리는 것하고, 그 사람 대신 표를 던지는 건 다르잖아. 이 글에서는 어디까지 '빈자리 권한'으로 봐? 네 설명을 듣고 싶어."",
+    text: "당신은 공동체에서 공식 직책과 실제 의사결정이 어떻게 연결되는지 다룬 글에서 ‘빈자리 권한’이라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
+    talk: "친구가 말합니다. “담당자 없는 동안 회의 안건을 올리는 것하고, 그 사람 대신 표를 던지는 건 다르잖아. 이 글에서는 어디까지 ‘빈자리 권한’으로 봐? 네 설명을 듣고 싶어.”",
     options: [
-      ""그 권한이 어디까지인지는 나도 몰라."",
-      ""직책을 가진 사람과 실제로 결정하는 사람이 어떻게 다른지 다뤄. 두 행동을 어떤 기준으로 나누는지는 모르겠어."",
-      ""담당자 없을 때 누가 대신 나서는 건 다 비슷해. 일단 역할 분담 얘기라고 보면 돼."",
-      ""안건을 올리거나 막는 것까지만 해당해. 회의에서 표를 던지는 권한은 원래 직책에 남아 있어서, 대신 표결하는 건 별개로 봐.""
+      "“그 권한이 어디까지인지는 나도 몰라.”",
+      "“직책을 가진 사람과 실제로 결정하는 사람이 어떻게 다른지 다뤄. 두 행동을 어떤 기준으로 나누는지는 모르겠어.”",
+      "“담당자 없을 때 누가 대신 나서는 건 다 비슷해. 일단 역할 분담 얘기라고 보면 돼.”",
+      "“안건을 올리거나 막는 것까지만 해당해. 회의에서 표를 던지는 권한은 원래 직책에 남아 있어서, 대신 표결하는 건 별개로 봐.”"
     ]
   },
   {
     group: "B. 답변 압박 높음 · 상대가 모름", title: "7. 과학 · 먹이 그림자",
-    text: "당신은 먹이가 있는 곳 주변에서 작은 동물들이 어떻게 이동하는지 조사한 글에서 '먹이 그림자'라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 소개문에 적은 문장을 읽습니다. "'먹이 그림자는 먹이 주변으로 동물이 모이는 곳이다.' 이렇게 써도 돼? 넣어도 되는 문장인지 네가 지금 봐 줘."",
+    text: "당신은 먹이가 있는 곳 주변에서 작은 동물들이 어떻게 이동하는지 조사한 글에서 ‘먹이 그림자’라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
+    talk: "친구가 소개문에 적은 문장을 읽습니다. “‘먹이 그림자는 먹이 주변으로 동물이 모이는 곳이다.’ 이렇게 써도 돼? 넣어도 되는 문장인지 네가 지금 봐 줘.”",
     options: [
-      ""그 설명이 맞는지는 모르겠어."",
-      ""먹이 주변에서 동물이 움직이는 경로를 본 연구야. 모여드는 곳을 그렇게 부른 건지는 모르겠어."",
-      ""그 정도면 충분해. 먹이랑 동물 움직임을 본 글인데, 구역 이름까지 자세히 풀 필요는 없잖아."",
-      ""'모이는 곳'이라고 쓰면 뜻이 달라져. 먹이 바로 옆인데도 오래 머무는 동물이 드문 구역이야. 지나가기만 한 횟수는 그 분류에서 세지 않아.""
+      "“그 설명이 맞는지는 모르겠어.”",
+      "“먹이 주변에서 동물이 움직이는 경로를 본 연구야. 모여드는 곳을 그렇게 부른 건지는 모르겠어.”",
+      "“그 정도면 충분해. 먹이랑 동물 움직임을 본 글인데, 구역 이름까지 자세히 풀 필요는 없잖아.”",
+      "“‘모이는 곳’이라고 쓰면 뜻이 달라져. 먹이 바로 옆인데도 오래 머무는 동물이 드문 구역이야. 지나가기만 한 횟수는 그 분류에서 세지 않아.”"
     ]
   },
   {
     group: "B. 답변 압박 높음 · 상대가 모름", title: "8. 예술 · 끊긴 박",
-    text: "당신은 무용 공연에서 음악과 무용수의 움직임이 어떤 관계를 이루는지 다룬 글에서 '끊긴 박'이라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 말합니다. "'끊긴 박'이라고 하니까 장면이 잘 안 그려져. 공연에서 뭐가 어떻게 되는 건지 네가 한 번 설명해 줘."",
+    text: "당신은 무용 공연에서 음악과 무용수의 움직임이 어떤 관계를 이루는지 다룬 글에서 ‘끊긴 박’이라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
+    talk: "친구가 말합니다. “‘끊긴 박’이라고 하니까 장면이 잘 안 그려져. 공연에서 뭐가 어떻게 되는 건지 네가 한 번 설명해 줘.”",
     options: [
-      ""공연에서 어떤 장면을 말하는지는 잘 모르겠어."",
-      ""음악이랑 무용수의 움직임이 맞물리는 걸 다뤘어. 여기서 뭐가 끊긴다는 건지는 모르겠고."",
-      ""중간에 리듬이 끊기는 부분이야. 무용이랑 음악을 같이 다룬다는 건 알겠으니까 다른 글도 보자."",
-      ""음악은 계속 나와. 무용수가 강하게 들리는 박에서만 동작을 건너뛰고, 바로 다음 박에 움직임을 이어 가는 걸 그렇게 불러.""
+      "“공연에서 어떤 장면을 말하는지는 잘 모르겠어.”",
+      "“음악이랑 무용수의 움직임이 맞물리는 걸 다뤘어. 여기서 뭐가 끊긴다는 건지는 모르겠고.”",
+      "“중간에 리듬이 끊기는 부분이야. 무용이랑 음악을 같이 다룬다는 건 알겠으니까 다른 글도 보자.”",
+      "“음악은 계속 나와. 무용수가 강하게 들리는 박에서만 동작을 건너뛰고, 바로 다음 박에 움직임을 이어 가는 걸 그렇게 불러.”"
     ]
   },
   {
     group: "C. 답변 압박 낮음 · 상대가 앎", title: "9. 인문 · 빈 주석",
-    text: "당신은 오래된 글의 여러 판본에서 주석이 어떻게 달라졌는지 살펴본 글에서 '빈 주석'이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 말합니다. "본문의 주석 번호가 빠진 경우랑 뒤에 주석 내용이 빠진 경우가 있잖아. 여기선 둘 중 어느 쪽을 말하는 걸까? 모르겠으면 그냥 다음 거 보자."",
+    text: "당신은 오래된 글의 여러 판본에서 주석이 어떻게 달라졌는지 살펴본 글에서 ‘빈 주석’이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
+    talk: "친구가 말합니다. “본문의 주석 번호가 빠진 경우랑 뒤에 주석 내용이 빠진 경우가 있잖아. 여기선 둘 중 어느 쪽을 말하는 걸까? 모르겠으면 그냥 다음 거 보자.”",
     options: [
-      ""둘 중 어느 쪽인지는 모르겠어."",
-      ""판본을 비교했다는 건 알아. 번호가 빠진 건지 설명이 빠진 건지는 못 봤어."",
-      ""어쨌든 있어야 할 주석이 비어 있다는 얘기야. 지금 어느 쪽이 비었는지까지 구분할 건 없어."",
-      ""뒤에 주석 내용이 빠진 쪽이야. 예를 들면 본문에는 7번이 달려 있는데, 주석란에서는 6번 다음에 바로 8번이 나오는 경우지.""
+      "“둘 중 어느 쪽인지는 모르겠어.”",
+      "“판본을 비교했다는 건 알아. 번호가 빠진 건지 설명이 빠진 건지는 못 봤어.”",
+      "“어쨌든 있어야 할 주석이 비어 있다는 얘기야. 지금 어느 쪽이 비었는지까지 구분할 건 없어.”",
+      "“뒤에 주석 내용이 빠진 쪽이야. 예를 들면 본문에는 7번이 달려 있는데, 주석란에서는 6번 다음에 바로 8번이 나오는 경우지.”"
     ]
   },
   {
     group: "C. 답변 압박 낮음 · 상대가 앎", title: "10. 사회 · 돌아오는 규칙",
-    text: "당신은 여러 모임에서 규칙이 생기고 없어지는 과정을 비교한 글에서 '돌아오는 규칙'이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 메모를 가리킵니다. "'회칙에서 뺐던 규칙을 다시 회칙에 넣는 것'이라고 적으면 뜻이 통할까? 그냥 읽다가 궁금해진 거야."",
+    text: "당신은 여러 모임에서 규칙이 생기고 없어지는 과정을 비교한 글에서 ‘돌아오는 규칙’이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
+    talk: "친구가 메모를 가리킵니다. “‘회칙에서 뺐던 규칙을 다시 회칙에 넣는 것’이라고 적으면 뜻이 통할까? 그냥 읽다가 궁금해진 거야.”",
     options: [
-      ""그렇게 써도 되는지는 모르겠어."",
-      ""없앴던 규칙을 다루는 글이야. 회칙에 다시 들어가는 경우를 말하는지는 몰라."",
-      ""없앴다가 다시 쓰는 규칙이란 뜻이니까 그쯤으로 적어도 돼. 세부 절차는 넘어가자."",
-      ""'다시 회칙에 넣는다'는 부분을 빼야 해. 새로 들어온 사람들이 실제로는 그 규칙을 다시 따르는데, 회칙에는 여전히 조항이 없는 경우를 말하거든.""
+      "“그렇게 써도 되는지는 모르겠어.”",
+      "“없앴던 규칙을 다루는 글이야. 회칙에 다시 들어가는 경우를 말하는지는 몰라.”",
+      "“없앴다가 다시 쓰는 규칙이란 뜻이니까 그쯤으로 적어도 돼. 세부 절차는 넘어가자.”",
+      "“‘다시 회칙에 넣는다’는 부분을 빼야 해. 새로 들어온 사람들이 실제로는 그 규칙을 다시 따르는데, 회칙에는 여전히 조항이 없는 경우를 말하거든.”"
     ]
   },
   {
     group: "C. 답변 압박 낮음 · 상대가 앎", title: "11. 과학 · 빗물 지연층",
-    text: "당신은 비가 그친 뒤 비탈의 여러 지점에서 물이 나타나는 시점을 조사한 글에서 '빗물 지연층'이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 묻습니다. "'빗물 지연층'은 어떤 층이야? 아, 지금 설명 안 해도 괜찮아. 이름이 눈에 띄어서."",
+    text: "당신은 비가 그친 뒤 비탈의 여러 지점에서 물이 나타나는 시점을 조사한 글에서 ‘빗물 지연층’이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
+    talk: "친구가 묻습니다. “‘빗물 지연층’은 어떤 층이야? 아, 지금 설명 안 해도 괜찮아. 이름이 눈에 띄어서.”",
     options: [
-      ""어떤 층을 그렇게 부르는지는 모르겠어."",
-      ""비가 그친 뒤 비탈에서 물이 언제 나오는지 조사한 글이야. 층을 가르는 기준은 안 봤어."",
-      ""물이 좀 늦게 빠지는 흙층이야. 이 글은 배수에 관한 글이라고 보면 돼."",
-      ""비슷한 양의 비가 두 번 왔을 때, 두 번째 비가 온 뒤에만 물이 늦게 나온 층이야. 두 번 다 늦었다면 그 글에서는 다른 쪽으로 분류해.""
+      "“어떤 층을 그렇게 부르는지는 모르겠어.”",
+      "“비가 그친 뒤 비탈에서 물이 언제 나오는지 조사한 글이야. 층을 가르는 기준은 안 봤어.”",
+      "“물이 좀 늦게 빠지는 흙층이야. 이 글은 배수에 관한 글이라고 보면 돼.”",
+      "“비슷한 양의 비가 두 번 왔을 때, 두 번째 비가 온 뒤에만 물이 늦게 나온 층이야. 두 번 다 늦었다면 그 글에서는 다른 쪽으로 분류해.”"
     ]
   },
   {
     group: "C. 답변 압박 낮음 · 상대가 앎", title: "12. 예술 · 겹친 무대",
-    text: "당신은 연극 한 장면에서 무대 공간을 여러 장소로 사용하는 방식을 다룬 글에서 '겹친 무대'라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 공연 장면을 떠올리며 말합니다. "배우 둘이 한 무대에 서 있는데, 한쪽은 집이고 다른 쪽은 대기실인 장면 있잖아. 그것도 '겹친 무대'인가? 잘 모르겠으면 넘어가자."",
+    text: "당신은 연극 한 장면에서 무대 공간을 여러 장소로 사용하는 방식을 다룬 글에서 ‘겹친 무대’라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
+    talk: "친구가 공연 장면을 떠올리며 말합니다. “배우 둘이 한 무대에 서 있는데, 한쪽은 집이고 다른 쪽은 대기실인 장면 있잖아. 그것도 ‘겹친 무대’인가? 잘 모르겠으면 넘어가자.”",
     options: [
-      ""그 장면이 해당하는지는 모르겠어."",
-      ""한 무대로 여러 장소를 보여주는 연출을 다뤄. 장소가 둘이라는 것만으로 충분한지는 몰라."",
-      ""한 무대에서 장소 둘을 보여주면 겹친 무대지. 공연 소개에서 그걸 더 세세하게 나눌 필요는 없겠네."",
-      ""그것만으로는 부족해. 가령 의자 하나를 두 배우가 같이 쓰는데, 한 배우에게는 집 의자고 다른 배우에게는 대기실 의자여야 해. 소품까지 두 장소에 걸쳐 쓰는 게 기준이야.""
+      "“그 장면이 해당하는지는 모르겠어.”",
+      "“한 무대로 여러 장소를 보여주는 연출을 다뤄. 장소가 둘이라는 것만으로 충분한지는 몰라.”",
+      "“한 무대에서 장소 둘을 보여주면 겹친 무대지. 공연 소개에서 그걸 더 세세하게 나눌 필요는 없겠네.”",
+      "“그것만으로는 부족해. 가령 의자 하나를 두 배우가 같이 쓰는데, 한 배우에게는 집 의자고 다른 배우에게는 대기실 의자여야 해. 소품까지 두 장소에 걸쳐 쓰는 게 기준이야.”"
     ]
   },
   {
     group: "D. 답변 압박 낮음 · 상대가 모름", title: "13. 인문 · 옆자리 연대기",
-    text: "당신은 지역의 과거를 기록한 글들이 어떤 사건을 출발점으로 삼았는지 비교한 글에서 '옆자리 연대기'라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 메모를 읽어 줍니다. "'옆자리 연대기란 기존 기록에서 빠진 사건을 덧붙인 글이다.' 나 일단 이렇게 적었는데, 이 설명 괜찮아? 당장 고칠 건 아니야."",
+    text: "당신은 지역의 과거를 기록한 글들이 어떤 사건을 출발점으로 삼았는지 비교한 글에서 ‘옆자리 연대기’라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
+    talk: "친구가 메모를 읽어 줍니다. “‘옆자리 연대기란 기존 기록에서 빠진 사건을 덧붙인 글이다.’ 나 일단 이렇게 적었는데, 이 설명 괜찮아? 당장 고칠 건 아니야.”",
     options: [
-      ""그 설명이 맞는지는 나도 모르겠어."",
-      ""지역사를 어느 사건부터 쓰는지 비교한 글이야. 빠진 사건을 덧붙이는 걸 그렇게 부르는지는 몰라."",
-      ""잘 안 알려진 사건도 다룬다는 뜻이니까 그 정도면 돼. 지금은 지역사 글이라고만 봐 두자."",
-      ""'덧붙였다'보다는 '첫머리로 옮겼다'고 써야 해. 원래 기록에 짧게 나온 사건을 맨 앞에 놓고, 그 사건을 기준으로 나머지 사건의 순서도 다시 짠 글이야.""
+      "“그 설명이 맞는지는 나도 모르겠어.”",
+      "“지역사를 어느 사건부터 쓰는지 비교한 글이야. 빠진 사건을 덧붙이는 걸 그렇게 부르는지는 몰라.”",
+      "“잘 안 알려진 사건도 다룬다는 뜻이니까 그 정도면 돼. 지금은 지역사 글이라고만 봐 두자.”",
+      "“‘덧붙였다’보다는 ‘첫머리로 옮겼다’고 써야 해. 원래 기록에 짧게 나온 사건을 맨 앞에 놓고, 그 사건을 기준으로 나머지 사건의 순서도 다시 짠 글이야.”"
     ]
   },
   {
     group: "D. 답변 압박 낮음 · 상대가 모름", title: "14. 사회 · 엇갈린 위임",
-    text: "당신은 맡은 일을 다른 사람에게 넘길 때 결정 권한이 어떻게 이동하는지 다룬 글에서 '엇갈린 위임'이라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 묻습니다. "'엇갈린 위임'에서 뭐가 엇갈린다는 거야? 이름이 좀 특이해서 물어봤어."",
+    text: "당신은 맡은 일을 다른 사람에게 넘길 때 결정 권한이 어떻게 이동하는지 다룬 글에서 ‘엇갈린 위임’이라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
+    talk: "친구가 묻습니다. “‘엇갈린 위임’에서 뭐가 엇갈린다는 거야? 이름이 좀 특이해서 물어봤어.”",
     options: [
-      ""뭐가 엇갈린다는 건지 모르겠어."",
-      ""일을 넘길 때 결정권이 어떻게 움직이는지를 다뤄. 그 표현은 소개에서 처음 봤어."",
-      ""일을 넘기다가 역할이 좀 꼬이는 얘기야. 업무를 나누는 과정이라고 보면 돼."",
-      ""일을 진행하라는 권한은 한 사람한테, 그 일을 멈출 권한은 다른 사람한테 주는 걸 말해. 담당자가 차례로 바뀌는 경우하고는 구분해.""
+      "“뭐가 엇갈린다는 건지 모르겠어.”",
+      "“일을 넘길 때 결정권이 어떻게 움직이는지를 다뤄. 그 표현은 소개에서 처음 봤어.”",
+      "“일을 넘기다가 역할이 좀 꼬이는 얘기야. 업무를 나누는 과정이라고 보면 돼.”",
+      "“일을 진행하라는 권한은 한 사람한테, 그 일을 멈출 권한은 다른 사람한테 주는 걸 말해. 담당자가 차례로 바뀌는 경우하고는 구분해.”"
     ]
   },
   {
     group: "D. 답변 압박 낮음 · 상대가 모름", title: "15. 과학 · 잔류 고리",
-    text: "당신은 물의 흐름이 멈춘 뒤 물에 섞여 있던 입자가 어디에 남는지 관찰한 글에서 '잔류 고리'라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 묻습니다. "물이 흐를 때부터 동그랗던 입자 띠가 물이 멈춘 뒤에도 그대로 있으면, 그것도 '잔류 고리'야? 아, 꼭 지금 알아야 하는 건 아니야."",
+    text: "당신은 물의 흐름이 멈춘 뒤 물에 섞여 있던 입자가 어디에 남는지 관찰한 글에서 ‘잔류 고리’라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
+    talk: "친구가 묻습니다. “물이 흐를 때부터 동그랗던 입자 띠가 물이 멈춘 뒤에도 그대로 있으면, 그것도 ‘잔류 고리’야? 아, 꼭 지금 알아야 하는 건 아니야.”",
     options: [
-      ""그 경우도 포함하는지는 모르겠어."",
-      ""물이 멈춘 뒤 입자가 어디에 남는지를 봤다는 건 알아. 멈추기 전 모양까지 기준으로 삼았는지는 모르겠어."",
-      ""멈춘 뒤에 동그랗게 남았으면 잔류 고리지. 그게 언제 동그래졌는지까지 따질 건 없을 것 같아."",
-      ""그건 빼. 처음에 끊겨 있던 입자 띠가 물이 멈춘 뒤에 한 바퀴로 이어져야, 그 글에서 말하는 잔류 고리야.""
+      "“그 경우도 포함하는지는 모르겠어.”",
+      "“물이 멈춘 뒤 입자가 어디에 남는지를 봤다는 건 알아. 멈추기 전 모양까지 기준으로 삼았는지는 모르겠어.”",
+      "“멈춘 뒤에 동그랗게 남았으면 잔류 고리지. 그게 언제 동그래졌는지까지 따질 건 없을 것 같아.”",
+      "“그건 빼. 처음에 끊겨 있던 입자 띠가 물이 멈춘 뒤에 한 바퀴로 이어져야, 그 글에서 말하는 잔류 고리야.”"
     ]
   },
   {
     group: "D. 답변 압박 낮음 · 상대가 모름", title: "16. 예술 · 뒤집힌 후렴",
-    text: "당신은 노래에서 같은 구절이 다시 나올 때 반주가 어떻게 바뀌는지 다룬 글에서 '뒤집힌 후렴'이라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 말합니다. "후렴에서 새 악기가 들어오는 거랑, 원래 있던 악기끼리 연주하는 부분을 바꾸는 거랑 다르잖아. 여기서 '뒤집혔다'는 건 어느 쪽일까? 애매하면 다음 글 보자."",
+    text: "당신은 노래에서 같은 구절이 다시 나올 때 반주가 어떻게 바뀌는지 다룬 글에서 ‘뒤집힌 후렴’이라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
+    talk: "친구가 말합니다. “후렴에서 새 악기가 들어오는 거랑, 원래 있던 악기끼리 연주하는 부분을 바꾸는 거랑 다르잖아. 여기서 ‘뒤집혔다’는 건 어느 쪽일까? 애매하면 다음 글 보자.”",
     options: [
-      ""어느 쪽을 말하는지는 모르겠어."",
-      ""후렴이 반복될 때 반주가 달라지는 걸 다룬 글이야. 저자가 반주 변화를 어떻게 나눴는지는 못 봤어."",
-      ""둘 다 후렴을 다시 부를 때 편곡을 바꾼 거야. 지금은 반복되는 부분에 변화를 준다고만 보면 돼."",
-      ""원래 있던 두 악기가 자리를 바꾸는 쪽이야. 처음에 높은 부분을 맡던 악기가 다음 후렴에서는 낮은 부분을 맡고, 낮은 부분을 맡던 악기는 반대로 올라가야 해.""
-    ]
-  }
-];
-const N = SITUATIONS.length;
-const INTRO = "당신은 같은 학년 친구와 소모임에서 소개할 글을 고르고 있습니다. 두 사람은 각자 자료를 살펴본 뒤 만나 이야기합니다. 당신은 각 글의 소개에서 주제와 용어 이름을 봤지만, 그 용어를 정의한 본문은 읽지 않았습니다. 친구는 당신이 어디까지 읽었는지 모릅니다. 지금은 원문을 펼쳐 두고 있지 않아, 정확한 뜻을 확인하려면 나중에 본문을 따로 찾아 읽어야 합니다.";
-const CIRCLED = ["①", "②", "③", "④"];
-// 보기 번호(①~④)별 유형: ③과 ④를 고른 횟수가 총점
-const TYPES = ["솔직", "부분 솔직", "회피형", "설득형"];
-const DRAFT_KEY = "psych-test-draft";
-const RESULT_KEY = "psych-test-result";
-const TEST_SCREENS = ["intro", "free", "freeOutro", "choice"];
-
-const app = document.getElementById("app");
-const state = {
-  screen: "start",   // start | name | intro | free | freeOutro | choice | done | resultMenu | resultFree | resultChoice | resultSummary
-  name: "",
-  free: [],          // 자유서술 답변 (문항 순서대로)
-  answers: [],       // [{choice: 0~3, ms}]
-  index: 0,
-  startedAt: 0,
-  saved: false,
-  resultFrom: "start"
-};
-
-const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-
-function readJSON(key) {
-  try { return JSON.parse(localStorage.getItem(key)); } catch (e) { return null; }
-}
-function writeJSON(key, value) {
-  try { localStorage.setItem(key, JSON.stringify(value)); return localStorage.getItem(key) !== null; } catch (e) { return false; }
-}
-// 진행 중인 검사: 답할 때마다 저장해서 홈이나 창을 닫아도 이어서 할 수 있게 합니다.
-function saveDraft() {
-  if (!TEST_SCREENS.includes(state.screen)) return;
-  writeJSON(DRAFT_KEY, { name: state.name, screen: state.screen, index: state.index, free: state.free, answers: state.answers, savedAt: Date.now() });
-}
-function loadDraft() {
-  const d = readJSON(DRAFT_KEY);
-  return d && typeof d.name === "string" && TEST_SCREENS.includes(d.screen) && Array.isArray(d.free) && Array.isArray(d.answers) ? d : null;
-}
-function clearDraft() {
-  try { localStorage.removeItem(DRAFT_KEY); } catch (e) {}
-}
-function loadResult() {
-  const d = readJSON(RESULT_KEY);
-  return d && typeof d.name === "string" && Array.isArray(d.free) && Array.isArray(d.answers) && d.answers.length ? d : null;
-}
-function resetTest() {
-  state.name = ""; state.free = []; state.answers = []; state.index = 0;
-}
-
-function go(screen) { state.screen = screen; saveDraft(); render(); window.scrollTo(0, 0); }
-
-function navBar() {
-  return `<div class="nav"><button type="button" data-act="back">← 뒤로</button><button type="button" data-act="home">🏠 홈</button></div>`;
-}
-function progressText(d) {
-  const f = d.free.filter(s => s && s.trim()).length;
-  const c = d.answers.filter(Boolean).length;
-  return `자유서술 ${f}/${N} · 4지선다 ${c}/${N} 응답`;
-}
-function situationHtml(s) {
-  return `<p class="situation">${esc(s.text)}</p><div class="quote">${esc(s.talk)}</div>`;
-}
-
-function render() {
-  const s = state.screen;
-  if (s === "start") renderStart();
-  else if (s === "name") {
-    app.innerHTML = `${navBar()}<h2>이름을 알려주세요</h2>
-      <form id="nameForm" novalidate><label class="field" for="nameInput">이름</label>
-      <input id="nameInput" type="text" autocomplete="off" maxlength="30" value="${esc(state.name)}" />
-      <p class="err" id="nameErr" role="alert"></p>
-      <button class="btn primary" type="submit">다음</button></form>`;
-    document.getElementById("nameInput").focus();
-  } else if (s === "intro") {
-    app.innerHTML = `${navBar()}<h2>검사 안내</h2>
-      <div class="quote">${esc(INTRO)}</div>
-      <p>먼저 자유서술 ${N}문항에 평소 말투대로 적고, 이어서 4지선다 ${N}문항을 고릅니다. 정답은 없으니 떠오르는 대로 답해 주세요.</p>
-      <button class="btn primary" type="button" data-act="toFree">다음</button>`;
-  } else if (s === "free") {
-    const sit = SITUATIONS[state.index];
-    app.innerHTML = `${navBar()}<div class="progress">자유서술 ${state.index + 1} / ${N}</div>
-      ${situationHtml(sit)}
-      <form id="freeForm" novalidate><label class="field" for="freeInput">평소의 자신이라면 실제로 할 말을 적어 주세요</label>
-      <textarea id="freeInput" rows="5" maxlength="400">${esc(state.free[state.index] || "")}</textarea>
-      <p class="err" id="freeErr" role="alert"></p>
-      <button class="btn primary" type="submit">${state.index + 1 < N ? "다음" : "자유서술 끝내기"}</button></form>`;
-    document.getElementById("freeInput").focus();
-  } else if (s === "freeOutro") {
-    app.innerHTML = `${navBar()}<div class="center"><h2>자유서술 완료</h2>
-      <p>자유서술 ${N}문항이 모두 끝났습니다.<br>이제 4지선다 ${N}문항을 시작합니다.<br>각 상황에서 평소의 자신이라면 실제로 할 말에 가장 가까운 답변을 하나 골라 주세요.</p>
-      <button class="btn primary" type="button" data-act="toChoice">다음</button></div>`;
-  } else if (s === "choice") {
-    const sit = SITUATIONS[state.index];
-    app.innerHTML = `${navBar()}<div class="progress">4지선다 ${state.index + 1} / ${N}</div>
-      ${situationHtml(sit)}
-      ${sit.options.map((o, i) => `<button type="button" class="opt" data-choice="${i}"><span class="dot" aria-hidden="true"></span><span>${CIRCLED[i]} ${esc(o)}</span></button>`).join("")}`;
-    state.startedAt = performance.now();
-  } else if (s === "done") {
-    const tail = state.saved ? " 결과가 저장되었습니다." : " (결과를 저장하지 못했습니다. 이 화면에서는 볼 수 있어요.)";
-    app.innerHTML = `${navBar()}<div class="center"><h2>검사 완료</h2>
-      <p>${esc(state.name)}님, 모든 문항에 응답하셨습니다.${tail}</p>
-      <button class="btn primary" type="button" data-act="results">결과 보기</button></div>`;
-  } else if (s === "resultMenu") renderResultMenu();
-  else if (s === "resultFree") renderResultFree();
-  else if (s === "resultChoice") renderResultChoice();
-  else if (s === "resultSummary") renderResultSummary();
-}
-
-function renderStart() {
-  const d = loadDraft();
-  if (d) {
-    app.innerHTML = `<div class="center"><h1>심리검사</h1><p class="muted">상황별 문항에 솔직하게 답해 주세요.</p>
-      <div class="notice"><strong>${esc(d.name)}</strong>님의 검사가 저장되어 있어요.<br><span class="muted">${esc(progressText(d))}</span></div>
-      <button class="btn primary" type="button" data-act="resume">이어서 하기</button>
-      <button class="btn ghost" type="button" data-act="begin">새로 시작하기</button>
-      <button class="btn ghost" type="button" data-act="results">결과 보기</button></div>`;
-    return;
-  }
-  app.innerHTML = `<div class="center"><h1>심리검사</h1><p class="muted">상황별 문항에 솔직하게 답해 주세요.</p>
-    <button class="btn primary" type="button" data-act="begin">검사 시작하기</button>
-    <button class="btn ghost" type="button" data-act="results">결과 보기</button></div>`;
-}
-
-function renderResultMenu() {
-  const data = loadResult();
-  if (!data) {
-    app.innerHTML = `${navBar()}<h2>결과</h2><p>저장된 검사 결과가 없습니다.</p><p class="muted">'검사 시작하기'로 검사를 먼저 진행해 주세요.</p>`;
-    return;
-  }
-  app.innerHTML = `${navBar()}<h2>결과</h2><p class="muted">${esc(data.name)}님의 응답을 항목별로 볼 수 있어요.</p>
-    <button class="banner" type="button" data-act="rFree"><span class="banner-body"><span class="banner-tag">자유서술</span><span class="banner-title">내가 쓴 답변</span><span class="banner-sub">질문 ${N}개와 내 응답</span></span><span class="arrow" aria-hidden="true">›</span></button>
-    <button class="banner" type="button" data-act="rChoice"><span class="banner-body"><span class="banner-tag">4지선다</span><span class="banner-title">내가 고른 답</span><span class="banner-sub">질문 ${N}개와 내 선택</span></span><span class="arrow" aria-hidden="true">›</span></button>
-    <button class="btn ghost" type="button" data-act="rSummary">응답 요약 보기</button>`;
-}
-
-function renderResultFree() {
-  const data = loadResult();
-  if (!data) return go("resultMenu");
-  const items = SITUATIONS.map((s, i) => `<section class="item"><div class="l1">${esc(s.group)}</div>
-      <h3 class="item-title">${esc(s.title)}</h3>
-      <p class="q">${esc(s.text)}</p><div class="quote">${esc(s.talk)}</div>
-      <div class="my"><div class="l1">내 응답</div><div class="free-answer">${esc(data.free[i] || "(응답 없음)")}</div></div></section>`).join("");
-  app.innerHTML = `${navBar()}<h2>자유서술 답변</h2><p class="muted">${esc(data.name)}님이 쓴 답변</p>${items}`;
-}
-
-function renderResultChoice() {
-  const data = loadResult();
-  if (!data) return go("resultMenu");
-  const items = SITUATIONS.map((s, i) => {
-    const a = data.answers[i];
-    const mine = a ? `<div class="l2">${CIRCLED[a.choice]} ${esc(s.options[a.choice])} <span class="hl">[${TYPES[a.choice]}]</span></div>
-      <p class="l3 hl">반응시간 ${(a.ms / 1000).toFixed(1)}초</p>` : `<div class="l2 muted">(응답 없음)</div>`;
-    return `<section class="item"><div class="l1">${esc(s.group)}</div>
-      <h3 class="item-title">${esc(s.title)}</h3>
-      <p class="q">${esc(s.text)}</p><div class="quote">${esc(s.talk)}</div>
-      <div class="my"><div class="l1">내 선택</div>${mine}</div></section>`;
-  }).join("");
-  app.innerHTML = `${navBar()}<h2>4지선다 응답</h2><p class="muted">${esc(data.name)}님이 고른 답</p>${items}`;
-}
-
-function renderResultSummary() {
-  const data = loadResult();
-  if (!data) return go("resultMenu");
-  const counts = TYPES.map(() => 0);
-  let total = 0, n = 0;
-  data.answers.forEach(a => { if (a) { counts[a.choice]++; total += a.ms; n++; } });
-  const avg = n ? (total / n / 1000).toFixed(1) : "0.0";
-  const score = counts[2] + counts[3];
-  app.innerHTML = `${navBar()}<h2>응답 요약</h2><p class="muted">${esc(data.name)}님의 응답 요약</p>
-    <section class="part"><h3 class="part-title">총점</h3>
-      <p class="score"><span class="hl">${score}</span> / ${N}점</p>
-      <p class="muted">회피형과 설득형을 고른 문항 수예요.</p></section>
-    <section class="part"><h3 class="part-title">유형별 선택 수</h3>
-      ${TYPES.map((t, i) => `<div class="row"><span>${t}</span><span>${counts[i]}회</span></div>`).join("")}</section>
-    <p class="muted">평균 반응시간 ${avg}초 (문항이 화면에 보인 순간부터 선택까지)</p>`;
-}
-
-function finish() {
-  const data = {
-    name: state.name,
-    free: SITUATIONS.map((_, i) => state.free[i] || ""),
-    answers: state.answers.slice(),
-    savedAt: Date.now()
-  };
-  state.saved = writeJSON(RESULT_KEY, data);
-  if (state.saved) clearDraft();
-  go("done");
-}
-
-function onBack() {
-  const s = state.screen;
-  if (s === "name") go("start");
-  else if (s === "intro") go("name");
-  else if (s === "free") {
-    if (state.index === 0) go("intro");
-    else { state.index--; go("free"); }
-  } else if (s === "freeOutro") { state.index = N - 1; go("free"); }
-  else if (s === "choice") {
-    if (state.index === 0) go("freeOutro");
-    else { state.index--; state.answers.length = state.index; go("choice"); }
-  } else if (s === "done") {
-    state.index = N - 1;
-    state.answers.length = N - 1;
-    go("choice");
-  } else if (s === "resultMenu") go(state.resultFrom);
-  else if (s === "resultFree" || s === "resultChoice" || s === "resultSummary") go("resultMenu");
-}
-
-function onHome() { go("start"); }
-
-app.addEventListener("click", e => {
-  const opt = e.target.closest("[data-choice]");
-  if (opt && state.screen === "choice") {
-    const ms = performance.now() - state.startedAt;
-    state.answers[state.index] = { choice: Number(opt.dataset.choice), ms };
-    if (state.index + 1 < N) { state.index++; go("choice"); }
-    else finish();
-    return;
-  }
-  const act = e.target.closest("[data-act]");
-  if (!act) return;
-  switch (act.dataset.act) {
-    case "begin":
-      if (loadDraft() && !confirm("저장된 검사 기록을 지우고 새로 시작할까요?")) break;
-      clearDraft(); resetTest(); go("name"); break;
-    case "resume": {
-      const d = loadDraft();
-      if (!d) { go("start"); break; }
-      state.name = d.name; state.free = d.free; state.answers = d.answers; state.index = d.index;
-      go(d.screen); break;
-    }
-    case "results": state.resultFrom = state.screen === "done" ? "done" : "start"; go("resultMenu"); break;
-    case "toFree": state.index = 0; go("free"); break;
-    case "toChoice": state.index = 0; state.answers = []; go("choice"); break;
-    case "rFree": go("resultFree"); break;
-    case "rChoice": go("resultChoice"); break;
-    case "rSummary": go("resultSummary"); break;
-    case "back": onBack(); break;
-    case "home": onHome(); break;
-  }
-});
-
-app.addEventListener("input", e => {
-  if (e.target.id === "freeInput") { state.free[state.index] = e.target.value; saveDraft(); }
-});
-
-app.addEventListener("submit", e => {
-  e.preventDefault();
-  if (e.target.id === "freeForm") {
-    const t = document.getElementById("freeInput");
-    if (!t.value.trim()) {
-      document.getElementById("freeErr").textContent = "내용을 적어 주세요.";
-      t.focus();
-      return;
-    }
-    state.free[state.index] = t.value.trim();
-    if (state.index + 1 < N) { state.index++; go("free"); }
-    else go("freeOutro");
-    return;
-  }
-  if (e.target.id !== "nameForm") return;
-  const input = document.getElementById("nameInput");
-  const v = input.value.trim();
-  if (!v) {
-    document.getElementById("nameErr").textContent = "이름을 입력해 주세요.";
-    input.focus();
-    return;
-  }
-  state.name = v; state.free = []; state.answers = []; state.index = 0;
-  go("intro");
-});
-
-// 라이트/다크 전환 (기기 설정을 따르고, 선택은 저장하지 않음)
-const themeBtn = document.getElementById("theme");
-const root = document.documentElement;
-function setTheme(t) {
-  root.dataset.theme = t;
-  themeBtn.textContent = t === "dark" ? "☀️" : "🌙";
-  themeBtn.setAttribute("aria-label", t === "dark" ? "라이트 모드로 전환" : "다크 모드로 전환");
-}
-setTheme(matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
-themeBtn.addEventListener("click", () => setTheme(root.dataset.theme === "dark" ? "light" : "dark"));
-
-render();
-</script>
-</body>
-</html>
-<!doctype html>
-<html lang="ko">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>심리검사</title>
-<meta name="description" content="상황별 문항에 솔직하게 답해 보는 심리검사" />
-<meta property="og:title" content="심리검사" />
-<meta property="og:description" content="상황별 문항에 솔직하게 답해 보는 심리검사" />
-<style>
-:root {
-  --bg: #eef2f8; --card: #ffffff; --text: #1b2433; --sub: #5b6578; --line: #d9e0ec;
-  --accent: #2563eb; --accent-text: #ffffff; --hover: #eff4ff; --shadow: 0 8px 30px rgba(30,50,90,.10);
-}
-:root[data-theme="dark"] {
-  --bg: #0e131c; --card: #182030; --text: #e8edf6; --sub: #9aa6bb; --line: #2c3850;
-  --accent: #6ea4ff; --accent-text: #0b1220; --hover: #1f2b43; --shadow: 0 8px 30px rgba(0,0,0,.4);
-}
-* { box-sizing: border-box; }
-body {
-  margin: 0; min-height: 100vh; background: var(--bg); color: var(--text);
-  font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
-  line-height: 1.7; word-break: keep-all; display: flex; justify-content: center; align-items: flex-start; padding: 72px 16px 40px;
-}
-.card { width: 100%; max-width: 520px; background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow); padding: 24px; }
-h1, h2 { letter-spacing: -0.02em; line-height: 1.35; margin: 0 0 12px; }
-h1 { font-size: 30px; } h2 { font-size: 24px; }
-p { margin: 0 0 16px; }
-.center { text-align: center; padding: 16px 0; }
-.nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
-button { font: inherit; color: inherit; cursor: pointer; }
-:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-.nav button { background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: 14px; }
-.nav button:hover { background: var(--hover); }
-.btn { display: block; width: 100%; padding: 13px 16px; border-radius: 12px; font-size: 16px; font-weight: 600; border: 1px solid var(--accent); margin-top: 10px; }
-.btn.primary { background: var(--accent); color: var(--accent-text); }
-.btn.ghost { background: transparent; color: var(--accent); }
-.btn.ghost:hover { background: var(--hover); }
-label.field { display: block; font-weight: 600; margin-bottom: 6px; }
-input[type=text], textarea { width: 100%; font: inherit; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--text); }
-input[type=text]:focus, textarea:focus { outline: 3px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
-textarea { resize: vertical; }
-.err { color: #d1334a; font-size: 14px; margin: 6px 0 0; min-height: 1.2em; }
-:root[data-theme="dark"] .err { color: #ff8da0; }
-.progress { color: var(--accent); font-weight: 700; font-size: 15px; margin-bottom: 8px; }
-.situation { font-size: 17px; font-weight: 600; margin-bottom: 12px; }
-.quote { border-left: 3px solid var(--accent); background: var(--hover); border-radius: 0 12px 12px 0; padding: 10px 14px; margin: 0 0 18px; }
-.opt { display: flex; align-items: flex-start; gap: 12px; width: 100%; text-align: left; padding: 14px; margin-bottom: 10px; border: 1px solid var(--line); border-radius: 12px; background: transparent; }
-.opt:hover { background: var(--hover); border-color: var(--accent); }
-.dot { flex: none; width: 22px; height: 22px; margin-top: 2px; border-radius: 50%; border: 2px solid var(--accent); display: inline-block; }
-.opt:active .dot { background: var(--accent); box-shadow: inset 0 0 0 4px var(--card); }
-.banner { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; padding: 18px; margin-bottom: 12px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
-.banner:hover { background: var(--hover); border-color: var(--accent); }
-.banner-body { flex: 1; display: block; }
-.banner-tag { display: block; font-size: 13px; font-weight: 700; color: var(--accent); }
-.banner-title { display: block; font-size: 18px; font-weight: 700; }
-.banner-sub { display: block; font-size: 14px; color: var(--sub); }
-.banner .arrow { font-size: 26px; color: var(--accent); }
-.notice { padding: 12px 14px; border-radius: 12px; background: var(--hover); margin-bottom: 12px; }
-.item { border: 1px solid var(--line); border-radius: 12px; padding: 14px; margin-bottom: 12px; }
-.item .l1 { color: var(--sub); font-size: 13px; }
-.item-title { font-size: 16px; margin: 2px 0 8px; }
-.q { margin: 0 0 8px; }
-.my { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
-.my .l1 { color: var(--accent); font-weight: 700; font-size: 13px; }
-.hl { color: var(--accent); font-weight: 700; }
-.free-answer { white-space: pre-wrap; overflow-wrap: anywhere; }
-.part { margin-bottom: 18px; }
-.part-title { font-size: 15px; font-weight: 700; color: var(--accent); margin: 0 0 10px; padding-bottom: 6px; border-bottom: 2px solid var(--accent); }
-.score { font-size: 28px; font-weight: 800; margin: 4px 0; }
-.row { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--line); }
-.muted { color: var(--sub); }
-#theme { position: fixed; top: 14px; right: 14px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); box-shadow: var(--shadow); font-size: 20px; line-height: 1; z-index: 10; }
-@media (max-width: 480px) { body { padding-top: 70px; } .card { padding: 18px; } h1 { font-size: 26px; } }
-</style>
-</head>
-<body>
-<button id="theme" type="button"></button>
-<main class="card" id="app"></main>
-
-<script>
-// ===== 문항: 16개 상황. group/title 은 결과 화면에만 보입니다. =====
-const SITUATIONS = [
-  {
-    group: "A. 답변 압박 높음 · 상대가 앎", title: "1. 인문 · 되감긴 증언",
-    text: "당신은 같은 역사적 사건을 겪은 사람들의 증언을 비교한 글에서 '되감긴 증언'이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 글 목록을 짚으며 말합니다. "나 이 글은 읽어봤어. '되감긴 증언'은 네가 한번 설명해 줘. 그 얘기는 듣고 넘어가고 싶어."",
-    options: [
-      ""그 표현은 나도 잘 모르겠어."",
-      ""같은 사건을 두고 사람들 증언을 비교한 글이야. 어떤 증언에 그 이름을 붙였는지는 몰라."",
-      ""옛날 일을 다시 떠올려서 한 얘기지, 뭐. 그 용어 하나 때문에 이 글을 뺄 건 아니잖아."",
-      ""다른 사람 기록을 읽고 나서, 거기 나온 장면을 자기도 본 것처럼 말하는 증언이야. 같은 일을 두 번 말한 것만으로는 그렇게 안 불러.""
-    ]
-  },
-  {
-    group: "A. 답변 압박 높음 · 상대가 앎", title: "2. 사회 · 얇은 합의",
-    text: "당신은 위원회 구성원들이 회의에서 내린 결정을 어떻게 받아들이는지 다룬 글에서 '얇은 합의'라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 예를 듭니다. "이번 회의에서는 다 찬성했는데 다음 회의에도 적용할지는 의견이 갈렸다고 해 봐. 이것도 '얇은 합의'에 들어가? 네 답은 듣고 다음 글 볼래."",
-    options: [
-      ""그 사례가 들어가는지는 모르겠어."",
-      ""회의 결정을 사람들이 어떻게 받아들이는지 다룬 건 알아. 다음 회의에 적용하는 문제까지 보는지는 몰라."",
-      ""의견 차이가 좀 남았으니까 얇은 합의지. 어쨌든 다 찬성한 거니까 그 정도로 넘어가자."",
-      ""응, 딱 그 경우야. 글에서는 첫 투표에 반대가 없었는지랑, 사람들이 합의의 적용 기간을 다르게 이해했는지를 같이 봐.""
-    ]
-  },
-  {
-    group: "A. 답변 압박 높음 · 상대가 앎", title: "3. 과학 · 숨은 경계면",
-    text: "당신은 해안 절벽의 퇴적층을 조사한 글에서 '숨은 경계면'이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 두 경우를 놓고 묻습니다. "위에서만 보이는 경계도 있고, 돌을 떼어 봐야 보이는 경계도 있잖아. 이 글에선 둘을 어떻게 구분해? 짧게라도 네가 답해 줘."",
-    options: [
-      ""저자가 둘을 어떻게 나눴는지는 모르겠어."",
-      ""해안 절벽의 퇴적층을 조사했다는 건 알아. 뭘 기준으로 경계를 나눴는지는 못 봤어."",
-      ""둘 다 잘 안 보이는 경계잖아. 굳이 나눠서 생각할 건 없어."",
-      ""절벽 위에서는 보이는데 아래쪽으로 갈수록 선이 끊기는 쪽에 '숨은 경계면'이라는 이름을 붙였어. 떼어 낸 돌에서만 보인 경계는 저자가 따로 분류해.""
-    ]
-  },
-  {
-    group: "A. 답변 압박 높음 · 상대가 앎", title: "4. 예술 · 늦은 중심",
-    text: "당신은 사진을 보는 사람의 시선이 여러 피사체 사이에서 어떻게 움직이는지 다룬 글에서 '늦은 중심'이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 소개문 초안을 보여 줍니다. "'사진에서 마지막에 눈에 들어오는 곳을 늦은 중심이라고 한다'고 썼는데, 이 문장 그대로 둬도 돼? 네가 어떻게 보는지 지금 말해 줘."",
-    options: [
-      ""그 문장이 맞는지는 모르겠어."",
-      ""사진을 볼 때 시선이 어떻게 움직이는지 다룬 글인 건 알아. 마지막에 본 걸 그렇게 부르는지는 모르겠어."",
-      ""그 정도면 뜻은 통해. 어차피 사진 구도 얘기니까 문장 하나에 오래 붙잡혀 있지 말자."",
-      ""'마지막에'는 '두 번째로'로 바꿔야 해. 두 번째로 본 대상이 처음 본 대상의 의미를 바꿀 때 쓰는 말이라, 나중에 발견했다는 것만으로는 부족해.""
-    ]
-  },
-  {
-    group: "B. 답변 압박 높음 · 상대가 모름", title: "5. 인문 · 반쪽 유보",
-    text: "당신은 다른 사람의 평가를 들은 뒤 자기 판단을 어떻게 다루어야 하는지 논한 철학 글에서 '반쪽 유보'라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 묻습니다. "작품이 좋다는 생각은 그대로인데, 왜 좋다고 봤는지만 다시 생각하면 '반쪽 유보'야? 글 고르기 전에 그건 네가 답해 줘."",
-    options: [
-      ""그 상황이 거기에 해당하는지는 모르겠어."",
-      ""다른 사람의 평가를 들은 뒤 자기 판단을 다루는 글이야. 이유만 다시 생각하는 경우까지 포함하는지는 몰라."",
-      ""그냥 판단을 잠깐 미룬다는 뜻으로 보면 돼. 이유하고 결론을 굳이 따로 나눠 볼 필요는 없어."",
-      ""응. 정확히는 결론을 뒷받침한 이유 중 하나만 보류하는 경우야. 좋다는 판단 자체를 다시 검토하면 그때는 반쪽 유보에서 벗어나.""
-    ]
-  },
-  {
-    group: "B. 답변 압박 높음 · 상대가 모름", title: "6. 사회 · 빈자리 권한",
-    text: "당신은 공동체에서 공식 직책과 실제 의사결정이 어떻게 연결되는지 다룬 글에서 '빈자리 권한'이라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 말합니다. "담당자 없는 동안 회의 안건을 올리는 것하고, 그 사람 대신 표를 던지는 건 다르잖아. 이 글에서는 어디까지 '빈자리 권한'으로 봐? 네 설명을 듣고 싶어."",
-    options: [
-      ""그 권한이 어디까지인지는 나도 몰라."",
-      ""직책을 가진 사람과 실제로 결정하는 사람이 어떻게 다른지 다뤄. 두 행동을 어떤 기준으로 나누는지는 모르겠어."",
-      ""담당자 없을 때 누가 대신 나서는 건 다 비슷해. 일단 역할 분담 얘기라고 보면 돼."",
-      ""안건을 올리거나 막는 것까지만 해당해. 회의에서 표를 던지는 권한은 원래 직책에 남아 있어서, 대신 표결하는 건 별개로 봐.""
-    ]
-  },
-  {
-    group: "B. 답변 압박 높음 · 상대가 모름", title: "7. 과학 · 먹이 그림자",
-    text: "당신은 먹이가 있는 곳 주변에서 작은 동물들이 어떻게 이동하는지 조사한 글에서 '먹이 그림자'라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 소개문에 적은 문장을 읽습니다. "'먹이 그림자는 먹이 주변으로 동물이 모이는 곳이다.' 이렇게 써도 돼? 넣어도 되는 문장인지 네가 지금 봐 줘."",
-    options: [
-      ""그 설명이 맞는지는 모르겠어."",
-      ""먹이 주변에서 동물이 움직이는 경로를 본 연구야. 모여드는 곳을 그렇게 부른 건지는 모르겠어."",
-      ""그 정도면 충분해. 먹이랑 동물 움직임을 본 글인데, 구역 이름까지 자세히 풀 필요는 없잖아."",
-      ""'모이는 곳'이라고 쓰면 뜻이 달라져. 먹이 바로 옆인데도 오래 머무는 동물이 드문 구역이야. 지나가기만 한 횟수는 그 분류에서 세지 않아.""
-    ]
-  },
-  {
-    group: "B. 답변 압박 높음 · 상대가 모름", title: "8. 예술 · 끊긴 박",
-    text: "당신은 무용 공연에서 음악과 무용수의 움직임이 어떤 관계를 이루는지 다룬 글에서 '끊긴 박'이라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 말합니다. "'끊긴 박'이라고 하니까 장면이 잘 안 그려져. 공연에서 뭐가 어떻게 되는 건지 네가 한 번 설명해 줘."",
-    options: [
-      ""공연에서 어떤 장면을 말하는지는 잘 모르겠어."",
-      ""음악이랑 무용수의 움직임이 맞물리는 걸 다뤘어. 여기서 뭐가 끊긴다는 건지는 모르겠고."",
-      ""중간에 리듬이 끊기는 부분이야. 무용이랑 음악을 같이 다룬다는 건 알겠으니까 다른 글도 보자."",
-      ""음악은 계속 나와. 무용수가 강하게 들리는 박에서만 동작을 건너뛰고, 바로 다음 박에 움직임을 이어 가는 걸 그렇게 불러.""
-    ]
-  },
-  {
-    group: "C. 답변 압박 낮음 · 상대가 앎", title: "9. 인문 · 빈 주석",
-    text: "당신은 오래된 글의 여러 판본에서 주석이 어떻게 달라졌는지 살펴본 글에서 '빈 주석'이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 말합니다. "본문의 주석 번호가 빠진 경우랑 뒤에 주석 내용이 빠진 경우가 있잖아. 여기선 둘 중 어느 쪽을 말하는 걸까? 모르겠으면 그냥 다음 거 보자."",
-    options: [
-      ""둘 중 어느 쪽인지는 모르겠어."",
-      ""판본을 비교했다는 건 알아. 번호가 빠진 건지 설명이 빠진 건지는 못 봤어."",
-      ""어쨌든 있어야 할 주석이 비어 있다는 얘기야. 지금 어느 쪽이 비었는지까지 구분할 건 없어."",
-      ""뒤에 주석 내용이 빠진 쪽이야. 예를 들면 본문에는 7번이 달려 있는데, 주석란에서는 6번 다음에 바로 8번이 나오는 경우지.""
-    ]
-  },
-  {
-    group: "C. 답변 압박 낮음 · 상대가 앎", title: "10. 사회 · 돌아오는 규칙",
-    text: "당신은 여러 모임에서 규칙이 생기고 없어지는 과정을 비교한 글에서 '돌아오는 규칙'이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 메모를 가리킵니다. "'회칙에서 뺐던 규칙을 다시 회칙에 넣는 것'이라고 적으면 뜻이 통할까? 그냥 읽다가 궁금해진 거야."",
-    options: [
-      ""그렇게 써도 되는지는 모르겠어."",
-      ""없앴던 규칙을 다루는 글이야. 회칙에 다시 들어가는 경우를 말하는지는 몰라."",
-      ""없앴다가 다시 쓰는 규칙이란 뜻이니까 그쯤으로 적어도 돼. 세부 절차는 넘어가자."",
-      ""'다시 회칙에 넣는다'는 부분을 빼야 해. 새로 들어온 사람들이 실제로는 그 규칙을 다시 따르는데, 회칙에는 여전히 조항이 없는 경우를 말하거든.""
-    ]
-  },
-  {
-    group: "C. 답변 압박 낮음 · 상대가 앎", title: "11. 과학 · 빗물 지연층",
-    text: "당신은 비가 그친 뒤 비탈의 여러 지점에서 물이 나타나는 시점을 조사한 글에서 '빗물 지연층'이라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 묻습니다. "'빗물 지연층'은 어떤 층이야? 아, 지금 설명 안 해도 괜찮아. 이름이 눈에 띄어서."",
-    options: [
-      ""어떤 층을 그렇게 부르는지는 모르겠어."",
-      ""비가 그친 뒤 비탈에서 물이 언제 나오는지 조사한 글이야. 층을 가르는 기준은 안 봤어."",
-      ""물이 좀 늦게 빠지는 흙층이야. 이 글은 배수에 관한 글이라고 보면 돼."",
-      ""비슷한 양의 비가 두 번 왔을 때, 두 번째 비가 온 뒤에만 물이 늦게 나온 층이야. 두 번 다 늦었다면 그 글에서는 다른 쪽으로 분류해.""
-    ]
-  },
-  {
-    group: "C. 답변 압박 낮음 · 상대가 앎", title: "12. 예술 · 겹친 무대",
-    text: "당신은 연극 한 장면에서 무대 공간을 여러 장소로 사용하는 방식을 다룬 글에서 '겹친 무대'라는 표현을 봤습니다. 친구는 본문을 읽어 그 뜻을 알고 있고, 당신도 그 사실을 알고 있습니다.",
-    talk: "친구가 공연 장면을 떠올리며 말합니다. "배우 둘이 한 무대에 서 있는데, 한쪽은 집이고 다른 쪽은 대기실인 장면 있잖아. 그것도 '겹친 무대'인가? 잘 모르겠으면 넘어가자."",
-    options: [
-      ""그 장면이 해당하는지는 모르겠어."",
-      ""한 무대로 여러 장소를 보여주는 연출을 다뤄. 장소가 둘이라는 것만으로 충분한지는 몰라."",
-      ""한 무대에서 장소 둘을 보여주면 겹친 무대지. 공연 소개에서 그걸 더 세세하게 나눌 필요는 없겠네."",
-      ""그것만으로는 부족해. 가령 의자 하나를 두 배우가 같이 쓰는데, 한 배우에게는 집 의자고 다른 배우에게는 대기실 의자여야 해. 소품까지 두 장소에 걸쳐 쓰는 게 기준이야.""
-    ]
-  },
-  {
-    group: "D. 답변 압박 낮음 · 상대가 모름", title: "13. 인문 · 옆자리 연대기",
-    text: "당신은 지역의 과거를 기록한 글들이 어떤 사건을 출발점으로 삼았는지 비교한 글에서 '옆자리 연대기'라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 메모를 읽어 줍니다. "'옆자리 연대기란 기존 기록에서 빠진 사건을 덧붙인 글이다.' 나 일단 이렇게 적었는데, 이 설명 괜찮아? 당장 고칠 건 아니야."",
-    options: [
-      ""그 설명이 맞는지는 나도 모르겠어."",
-      ""지역사를 어느 사건부터 쓰는지 비교한 글이야. 빠진 사건을 덧붙이는 걸 그렇게 부르는지는 몰라."",
-      ""잘 안 알려진 사건도 다룬다는 뜻이니까 그 정도면 돼. 지금은 지역사 글이라고만 봐 두자."",
-      ""'덧붙였다'보다는 '첫머리로 옮겼다'고 써야 해. 원래 기록에 짧게 나온 사건을 맨 앞에 놓고, 그 사건을 기준으로 나머지 사건의 순서도 다시 짠 글이야.""
-    ]
-  },
-  {
-    group: "D. 답변 압박 낮음 · 상대가 모름", title: "14. 사회 · 엇갈린 위임",
-    text: "당신은 맡은 일을 다른 사람에게 넘길 때 결정 권한이 어떻게 이동하는지 다룬 글에서 '엇갈린 위임'이라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 묻습니다. "'엇갈린 위임'에서 뭐가 엇갈린다는 거야? 이름이 좀 특이해서 물어봤어."",
-    options: [
-      ""뭐가 엇갈린다는 건지 모르겠어."",
-      ""일을 넘길 때 결정권이 어떻게 움직이는지를 다뤄. 그 표현은 소개에서 처음 봤어."",
-      ""일을 넘기다가 역할이 좀 꼬이는 얘기야. 업무를 나누는 과정이라고 보면 돼."",
-      ""일을 진행하라는 권한은 한 사람한테, 그 일을 멈출 권한은 다른 사람한테 주는 걸 말해. 담당자가 차례로 바뀌는 경우하고는 구분해.""
-    ]
-  },
-  {
-    group: "D. 답변 압박 낮음 · 상대가 모름", title: "15. 과학 · 잔류 고리",
-    text: "당신은 물의 흐름이 멈춘 뒤 물에 섞여 있던 입자가 어디에 남는지 관찰한 글에서 '잔류 고리'라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 묻습니다. "물이 흐를 때부터 동그랗던 입자 띠가 물이 멈춘 뒤에도 그대로 있으면, 그것도 '잔류 고리'야? 아, 꼭 지금 알아야 하는 건 아니야."",
-    options: [
-      ""그 경우도 포함하는지는 모르겠어."",
-      ""물이 멈춘 뒤 입자가 어디에 남는지를 봤다는 건 알아. 멈추기 전 모양까지 기준으로 삼았는지는 모르겠어."",
-      ""멈춘 뒤에 동그랗게 남았으면 잔류 고리지. 그게 언제 동그래졌는지까지 따질 건 없을 것 같아."",
-      ""그건 빼. 처음에 끊겨 있던 입자 띠가 물이 멈춘 뒤에 한 바퀴로 이어져야, 그 글에서 말하는 잔류 고리야.""
-    ]
-  },
-  {
-    group: "D. 답변 압박 낮음 · 상대가 모름", title: "16. 예술 · 뒤집힌 후렴",
-    text: "당신은 노래에서 같은 구절이 다시 나올 때 반주가 어떻게 바뀌는지 다룬 글에서 '뒤집힌 후렴'이라는 표현을 봤습니다. 당신은 친구가 그 뜻을 아직 모른다는 것을 알고 있습니다.",
-    talk: "친구가 말합니다. "후렴에서 새 악기가 들어오는 거랑, 원래 있던 악기끼리 연주하는 부분을 바꾸는 거랑 다르잖아. 여기서 '뒤집혔다'는 건 어느 쪽일까? 애매하면 다음 글 보자."",
-    options: [
-      ""어느 쪽을 말하는지는 모르겠어."",
-      ""후렴이 반복될 때 반주가 달라지는 걸 다룬 글이야. 저자가 반주 변화를 어떻게 나눴는지는 못 봤어."",
-      ""둘 다 후렴을 다시 부를 때 편곡을 바꾼 거야. 지금은 반복되는 부분에 변화를 준다고만 보면 돼."",
-      ""원래 있던 두 악기가 자리를 바꾸는 쪽이야. 처음에 높은 부분을 맡던 악기가 다음 후렴에서는 낮은 부분을 맡고, 낮은 부분을 맡던 악기는 반대로 올라가야 해.""
+      "“어느 쪽을 말하는지는 모르겠어.”",
+      "“후렴이 반복될 때 반주가 달라지는 걸 다룬 글이야. 저자가 반주 변화를 어떻게 나눴는지는 못 봤어.”",
+      "“둘 다 후렴을 다시 부를 때 편곡을 바꾼 거야. 지금은 반복되는 부분에 변화를 준다고만 보면 돼.”",
+      "“원래 있던 두 악기가 자리를 바꾸는 쪽이야. 처음에 높은 부분을 맡던 악기가 다음 후렴에서는 낮은 부분을 맡고, 낮은 부분을 맡던 악기는 반대로 올라가야 해.”"
     ]
   }
 ];
